@@ -18,13 +18,14 @@ https://kazuya-ai-lab.github.io/jackdoku-play/
 
 ## Current distribution
 
-- Source: `kazuya-ai-lab/jackdoku` `70261865ff90e18d9446f0a9d8d2c744d71f6891`
-- Source change: PR #41 `fix(ui): ライトモードの盤面線を半分の太さに調整` ＋ PR #42 `test(ui): ライトモード線幅テストの検証を修正`
-- Source workflow: Playtest Package Run #25（検証成功）
-- Playable levels: 5,000
+- Source: `kazuya-ai-lab/jackdoku` `4ba4e316f2173882ff78fd372ee123aa73bfab71`
+- Source change: PR #44 `feat(puzzle): レベル7,000まで拡張`
+- Source workflow: Playtest Package Run #26（検証成功）
+- Playable levels: 7,000（Level 5,001〜7,000を追加）
 - Board progression: 5×5〜9×9
-- Level 161〜5,000: 9×9
-- Level Select: 50件Paging / 100 pages
+- Level 161〜7,000: 9×9
+- Level Select: 50件Paging / 140 pages
+- Save v2: 公開済み5,000問の問題と順序を維持。Level 5,000の途中セーブから再開でき、クリア後に5,001を解放
 - Single Tap / Click: ×（Double Tap判定待機 200ms）
 - Double Tap / Double Click: Jack Russell Terrier
 - Swipe / Drag: ×を一括入力
@@ -38,6 +39,6 @@ https://kazuya-ai-lab.github.io/jackdoku-play/
 - Scroll control: 1画面表示中は盤面外の縦スワイプによるページ移動・跳ね返りを抑制。Dialog内スクロールとピンチ拡大を維持
 - Hint: Player UIでは非提供
 - Status: `Level / Dogs`のみ（TREATS / TIMEなし）
-- Artifact size: 3,103,816 bytes
-- Artifact SHA-256: `519c17df8a61977197bd02c056586cbd3c9d770628d9477bab0dd87ac24d8595`
+- Artifact size: 4,316,988 bytes
+- Artifact SHA-256: `d661a888f36a858439d39b500a20c2bd17dc9299532efcd75e691dabe9256494`
 - Pages deployment: PR Merge後に`main`から自動再配信
